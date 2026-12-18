@@ -1,0 +1,20 @@
+
+# Laravel
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/.env.backup
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+
+# React / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# General
+.DS_Store
+Thumbs.db
+*.log

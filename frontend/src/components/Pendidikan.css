@@ -1,0 +1,118 @@
+.pendidikan-section {
+  padding: 30px 0;
+  background-color: #fff9d9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pendidikan-header {
+  margin-bottom: 50px;
+  margin-top: 0px;
+}
+
+.pendidikan-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.pendidikan-header p {
+  color: #777;
+}
+
+/* Timeline */
+.pendidikan-timeline {
+  position: relative;
+  padding-left: 30px;
+}
+
+/* Garis vertikal */
+.pendidikan-timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background-color: #0d9488;
+}
+
+/* Item pendidikan */
+.pendidikan-item {
+  position: relative;
+  margin-bottom: 45px;
+  cursor: pointer;
+}
+
+/* Titik timeline */
+.pendidikan-dot {
+  position: absolute;
+  left: -30px;
+  top: 5px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #0d9488;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #0d9488;
+}
+
+/* Informasi pendidikan */
+.pendidikan-content h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.pendidikan-content p {
+  color: #777;
+  margin-bottom: 5px;
+}
+
+/* Tombol titik timeline */
+.pendidikan-dot {
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.3s ease;
+}
+
+.pendidikan-item:hover .pendidikan-dot,
+.pendidikan-item.active .pendidikan-dot {
+  transform: scale(1.3);
+}
+
+/* Detail pendidikan */
+.pendidikan-detail {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 550px;
+
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease, max-height 0.4s ease, margin 0.4s ease;
+}
+
+.pendidikan-item:hover .pendidikan-detail,
+.pendidikan-item.active .pendidikan-detail {
+  max-height: 250px;
+  opacity: 1;
+  transform: translateY(0);
+  margin-top: 15px;
+}
+
+.pendidikan-detail img {
+  width: 300px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.pendidikan-detail p {
+  font-size: 0.9rem;
+  color: #666;
+}
